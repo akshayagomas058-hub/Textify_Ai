@@ -1,0 +1,34 @@
+===== ORIGINAL IMAGE OCR =====
+
+TEXTIFY - TELUGU OCR TEST
+
+నా పేరు రాము.
+
+నేను వరంగల్‌లో నివసిస్తున్నాను.
+
+తెలుగు భాష చాలా అందమైనది.
+
+ఈ రోజు మంచి రోజు.
+
+మన దేశం భారతదేశం.
+
+English test: My name is Ramu. | live in Warangal.
+This image is designed for testing Telugu and English OCR.
+
+
+===== ENHANCED IMAGE OCR =====
+
+TEXTIFY - TELUGU OCR TEST
+
+నా పెరు రాము.
+
+నేను వరంగల్‌లో నివసిస్తున్నాను.
+
+తెలుగు భాష చాలా అందమైనది.
+
+ఈ రోజు మంచి రోజు.
+
+మన దేశం భారతదేశం.
+
+English test: My name is Ramu. | live in Warangal.
+This image is designed for testing Telugu and English OCR.

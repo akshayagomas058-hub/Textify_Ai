@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+textify.db
+static/uploads/*
+static/downloads/*

@@ -1,0 +1,11 @@
+Flask>=3.0
+Flask-Bcrypt>=1.0
+Pillow>=10.0
+pytesseract>=0.3.10
+PyMuPDF>=1.24
+langdetect>=1.0.9
+deep-translator>=1.11.4
+requests>=2.31
+gunicorn>=22.0; sys_platform != "win32"
+transformers>=4.40
+torch>=2.2
